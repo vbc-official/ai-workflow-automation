@@ -16,6 +16,8 @@ metadata:
 
 # AI Workflow Automation
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Skill giúp doanh nghiệp mọi quy mô rà soát các tác vụ lặp lại, ưu tiên hóa quy trình mang lại ROI cao nhất và thiết kế kiến trúc workflow tự động hóa bền vững, an toàn dữ liệu, sẵn sàng đưa vào vận hành thực tế.
 
 ## Khi nào kích hoạt (When to Use)
