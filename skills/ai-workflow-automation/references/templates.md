@@ -5,7 +5,7 @@
 Chấm điểm mỗi tiêu chí từ **1 (Rất thấp) đến 5 (Rất cao)**:
 `Automation Score = Frequency x Time Saved x Error Risk` (Tối đa 125 điểm)
 
-| Tên quy trình (As-Is) | Frequency (1–5) | Time Saved (1–5) | Error Risk (1–5) | Tổng điểm | Giờ tiết kiệm/tháng | Quyết định |
+| Tên quy trình (As-Is) | Frequency (1-5) | Time Saved (1-5) | Error Risk (1-5) | Tổng điểm | Giờ tiết kiệm/tháng | Quyết định |
 |---|---|---|---|---|---|---|
 | Nhập liệu hóa đơn PDF vào phần mềm kế toán | 5 (Hàng ngày) | 4 (30p/ngày) | 5 (Sai MST/số tiền) | **100** | 11 giờ | **Làm ngay (Quick Win)** |
 | Tổng hợp báo cáo doanh thu tuần từ 3 file Excel | 3 (Hàng tuần) | 4 (2h/tuần) | 3 (Lỗi công thức) | **36** | 8 giờ | Làm ở Pha 2 |
@@ -13,7 +13,7 @@ Chấm điểm mỗi tiêu chí từ **1 (Rất thấp) đến 5 (Rất cao)**:
 
 ---
 
-## Template 2: Bản thiết kế Trigger–Condition–Action & An toàn (DLQ + HITL)
+## Template 2: Bản thiết kế Trigger-Condition-Action & An toàn (DLQ + HITL)
 
 ```text
 [1. TRIGGER]
@@ -50,7 +50,7 @@ Chấm điểm mỗi tiêu chí từ **1 (Rất thấp) đến 5 (Rất cao)**:
 
 ## Worked Example (Ví dụ thực tế tại Việt Nam)
 
-**Doanh nghiệp:** Công ty phân phối vật tư y tế quy mô 35 nhân sự tại TP.HCM. Mỗi ngày bộ phận Kế toán nhận 40–60 hóa đơn đầu vào (file PDF/XML qua email) và phải gõ tay từng dòng vào file tổng hợp trước khi đẩy lên phần mềm kế toán MISA.
+**Doanh nghiệp:** Công ty phân phối vật tư y tế quy mô 35 nhân sự tại TP.HCM. Mỗi ngày bộ phận Kế toán nhận 40-60 hóa đơn đầu vào (file PDF/XML qua email) và phải gõ tay từng dòng vào file tổng hợp trước khi đẩy lên phần mềm kế toán MISA.
 
 1. **Chấm điểm ROI:** Frequency = 5, Time Saved = 5 (mất 2,5 giờ/ngày), Error Risk = 4 (hay gõ nhầm mã số thuế) -> **100/125 điểm**.
 2. **Giải pháp triển khai (n8n + Google Sheets + Telegram Bot):**

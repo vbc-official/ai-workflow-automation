@@ -20,16 +20,16 @@ Skill giúp doanh nghiệp mọi quy mô rà soát các tác vụ lặp lại, �
 
 ## Khi nào kích hoạt (When to Use)
 
-- Doanh nghiệp có nhiều thao tác thủ công lặp đi lặp lại (nhập liệu hóa đơn, tổng hợp báo cáo, đồng bộ CRM – Kế toán, onboarding nhân sự/khách hàng) gây tốn thời gian và dễ sai sót.
+- Doanh nghiệp có nhiều thao tác thủ công lặp đi lặp lại (nhập liệu hóa đơn, tổng hợp báo cáo, đồng bộ CRM - Kế toán, onboarding nhân sự/khách hàng) gây tốn thời gian và dễ sai sót.
 - Cần đánh giá xem quy trình nào nên tự động hóa trước dựa trên chi phí, tần suất và rủi ro (**Automation ROI Scoring**).
-- Cần bản thiết kế kỹ thuật chi tiết theo mô hình **Trigger – Condition – Action** để triển khai trên n8n, Make, Zapier, Microsoft Power Automate hoặc Python script.
+- Cần bản thiết kế kỹ thuật chi tiết theo mô hình **Trigger - Condition - Action** để triển khai trên n8n, Make, Zapier, Microsoft Power Automate hoặc Python script.
 - Cần bổ sung cơ chế bảo vệ cho workflow hiện có: chống chạy trùng (**Idempotency**), xử lý lỗi/Dead-Letter Alert và bước duyệt của con người (**Human-in-the-Loop**).
 - Cần chuyển đổi quy trình xử lý chứng từ, email, PDF hoặc form khách hàng sang trích xuất dữ liệu có cấu trúc bằng AI có kiểm soát chất lượng.
 - Không dùng cho các bài toán tối ưu chiến lược kinh doanh thuần túy không liên quan đến quy trình vận hành hoặc chỉ hỏi cách dùng 1 phím tắt Excel đơn lẻ.
 
 ## Thông tin đầu vào & Khai thác ngữ cảnh (Inputs & Smart Defaults)
 
-Hỏi ngắn gọn tối đa 3–4 câu nếu thiếu thông tin; áp dụng mặc định thông minh để xuất bản thiết kế ngay:
+Hỏi ngắn gọn tối đa 3-4 câu nếu thiếu thông tin; áp dụng mặc định thông minh để xuất bản thiết kế ngay:
 
 | Tham số đầu vào | Giá trị mặc định (Smart Default) | Ghi chú khai thác |
 |---|---|---|
@@ -37,18 +37,18 @@ Hỏi ngắn gọn tối đa 3–4 câu nếu thiếu thông tin; áp dụng m�
 | Hệ sinh thái phần mềm đang dùng | Google Workspace / Microsoft 365 + CRM / Sheet | Xác định khả năng kết nối API/Webhook |
 | Nền tảng Automation ưu tiên | n8n (linh hoạt, tiết kiệm) hoặc Power Automate (nếu dùng M365) | Có thể đề xuất Python script nếu xử lý file lớn |
 | Yêu cầu kiểm soát rủi ro | Human-in-the-Loop cho giao dịch tài chính / email gửi hàng loạt | Tránh AI/Bot gửi nhầm thông tin nhạy cảm |
-| Chi phí nhân sự tham chiếu | ~100.000–150.000đ / giờ công văn phòng | Dùng tính toán Break-even Point và ROI |
+| Chi phí nhân sự tham chiếu | ~100.000-150.000đ / giờ công văn phòng | Dùng tính toán Break-even Point và ROI |
 | Mục tiêu SLA hoàn thành | Giảm >= 70% thời gian xử lý thủ công | Làm cơ sở nghiệm thu sau giai đoạn Pilot |
 
 ## Quy trình thực hiện chuẩn (Step-by-Step Workflow)
 
 ### Bước 1: Process Mining & Chấm điểm ROI nút thắt (Bottleneck Scoring)
 - Liệt kê các bước trong quy trình hiện tại (As-Is): Ai làm, làm trên công cụ nào, đầu vào/đầu ra là gì, mất bao nhiêu phút/lần.
-- Chấm điểm ưu tiên tự động hóa (thang 1–5 cho mỗi tiêu chí):
+- Chấm điểm ưu tiên tự động hóa (thang 1-5 cho mỗi tiêu chí):
   $$\text{Automation Score} = \text{Frequency (Tần suất)} \times \text{Time Saved (Thời gian tiết kiệm)} \times \text{Error Risk (Rủi ro sai sót thủ công)}$$
 - Chọn quy trình có điểm cao nhất và ít phụ thuộc hệ thống đóng (legacy) nhất để làm **Quick Win** trước.
 
-### Bước 2: Thiết kế kiến trúc Trigger – Condition – Action (To-Be)
+### Bước 2: Thiết kế kiến trúc Trigger - Condition - Action (To-Be)
 - **Trigger (Kích hoạt)**: Webhook thời gian thực, email đến, form submit, hoặc lịch chạy Cron (Scheduled).
 - **Condition & Transform (Điều kiện & Biến đổi)**: Lọc dữ liệu rác, chuẩn hóa định dạng ngày/tiền tệ, gọi AI (LLM) trích xuất dữ liệu có cấu trúc (JSON Schema) nếu đầu vào là văn bản/PDF tự do.
 - **Action (Hành động)**: Ghi vào Database/Sheet/CRM, tạo chứng từ, gửi thông báo Slack/Teams/Zalo.
@@ -74,7 +74,7 @@ Hỏi ngắn gọn tối đa 3–4 câu nếu thiếu thông tin; áp dụng m�
 1. **Bảng chấm điểm ROI Quy trình (Process Audit & ROI Matrix)**:
    - So sánh quy trình As-Is vs To-Be, chấm điểm `Frequency x Time Saved x Error Risk` và tính toán giờ công/chi phí tiết kiệm dự kiến.
    - Đánh giá Break-even Point giữa chi phí công cụ automation và giá trị giờ công tiết kiệm được.
-2. **Sơ đồ & Đặc tả Trigger–Condition–Action**:
+2. **Sơ đồ & Đặc tả Trigger-Condition-Action**:
    - Mô tả từng bước node/module, ánh xạ dữ liệu JSON đầu vào/ra, Schema Validation và công cụ đề xuất (n8n/Make/Power Automate/Python).
    - Quy định rõ giới hạn Rate Limit của từng API ngoài và cách chia nhỏ batch khi xử lý dữ liệu lớn.
 3. **Kiến trúc An toàn & Kiểm soát lỗi**:
@@ -89,7 +89,7 @@ Hỏi ngắn gọn tối đa 3–4 câu nếu thiếu thông tin; áp dụng m�
 Đối chiếu bản thiết kế với các tiêu chuẩn sau và tham khảo mẫu triển khai tại [references/templates.md](./references/templates.md):
 
 - [ ] Có bảng tính **ROI Scoring** (`Frequency x Time Saved x Error Risk`) để chứng minh lý do chọn quy trình tự động hóa.
-- [ ] Kiến trúc **Trigger–Condition–Action** ghi rõ công cụ cụ thể, định dạng dữ liệu trao đổi và không phụ thuộc bước thủ công ẩn.
+- [ ] Kiến trúc **Trigger-Condition-Action** ghi rõ công cụ cụ thể, định dạng dữ liệu trao đổi và không phụ thuộc bước thủ công ẩn.
 - [ ] Có cơ chế **Idempotency** chống trùng lặp dữ liệu và **Dead-Letter Alert** khi API/hệ thống đích gặp sự cố.
 - [ ] Có ít nhất 1 cổng **Human-in-the-Loop** cho các tác vụ rủi ro cao hoặc bước AI trích xuất có độ tin cậy thấp.
 - [ ] Kèm lộ trình **Shadow Mode -> Pilot -> Production** và chỉ số đo lường trước/sau rõ ràng.
