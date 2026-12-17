@@ -1,0 +1,18 @@
+{
+  "name": "ai-workflow-automation",
+  "displayName": "AI Workflow Automation (AI-56) — Tự động hóa các bước lặp lại trong công việc",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ai-workflow-automation",
+  "homepage": "https://github.com/vbc-official/ai-workflow-automation",
+  "description": "Tự động hóa các bước lặp lại trong công việc. Dành cho Doanh nghiệp mọi quy mô.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Doanh nghiệp có nhiều thao tác thủ công lặp đi lặp lại (nhập liệu hóa đơn, tổng hợp báo cáo, đồng bộ CRM – Kế toán, onboarding nhân sự/khách hàng) gây tốn thời gian và dễ sai sót",
+    "Cần đánh giá xem quy trình nào nên tự động hóa trước dựa trên chi phí, tần suất và rủi ro (Automation ROI Scoring)",
+    "Cần bản thiết kế kỹ thuật chi tiết theo mô hình Trigger – Condition – Action để triển khai trên n8n, Make, Zapier, Microsoft Power Automate hoặc Python script"
+  ]
+}
