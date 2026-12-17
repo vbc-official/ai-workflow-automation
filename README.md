@@ -50,22 +50,11 @@ Copy `skills/ai-workflow-automation/` into `~/.gemini/config/skills/`, `~/.claud
 
 1. **Structured AI Execution:** Loads the full operating manual in `skills/ai-workflow-automation/SKILL.md` and bilingual templates in `skills/ai-workflow-automation/references/templates.md`.
 2. **Input Schema Validation:** Validates required context fields (`goal`, `context`, `audience`, `outputFormat`) before execution.
-3. **5-Language CLI Tooling (`scripts/`):** Ships ready-to-run utilities in **Python, TypeScript, JavaScript, Shell, and PowerShell**.
 
 ### Sample Prompts / Câu lệnh mẫu
 - *"Doanh nghiệp có nhiều thao tác thủ công lặp đi lặp lại (nhập liệu hóa đơn, tổng hợp báo cáo, đồng bộ CRM - Kế toán, onboarding nhân sự/khách hàng) gây tốn thời gian và dễ sai sót"*
 - *"Cần đánh giá xem quy trình nào nên tự động hóa trước dựa trên chi phí, tần suất và rủi ro (Automation ROI Scoring)"*
 - *"Cần bản thiết kế kỹ thuật chi tiết theo mô hình Trigger - Condition - Action để triển khai trên n8n, Make, Zapier, Microsoft Power Automate hoặc Python script"*
-
-## Multi-Language CLI Runners (`scripts/`)
-
-| Language | File | Sample Commands |
-| :--- | :--- | :--- |
-| **Python** | `scripts/run_skill.py` | `python scripts/run_skill.py --template input.json` / `--validate input.json` |
-| **TypeScript** | `scripts/skill_runner.ts` | `node scripts/skill_runner.ts --validate input.json` |
-| **JavaScript** | `scripts/validate_skill.js` | `node scripts/validate_skill.js --template input.json` |
-| **Shell (Bash)** | `scripts/quickstart.sh` | `bash scripts/quickstart.sh --info` |
-| **PowerShell** | `scripts/Invoke-Skill.ps1` | `pwsh -File scripts/Invoke-Skill.ps1 -Mode Info` |
 
 ---
 
