@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-workflow-automation",
   "homepage": "https://github.com/vbc-official",
-  "description": "Automate repetitive business workflows end-to-end. Tự động hóa các bước lặp lại trong công việc. Target: Businesses / Doanh nghiệp mọi quy mô.",
+  "description": "Automate repetitive business workflows end-to-end | Tự động hóa các bước lặp lại trong công việc",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Doanh nghiệp có nhiều thao tác thủ công lặp đi lặp lại (nhập liệu hóa đơn, tổng hợp báo cáo, đồng bộ CRM - Kế toán, onboarding nhân sự/khách hàng) gây tốn thời gian và dễ sai sót",

@@ -56,6 +56,14 @@ Copy `skills/ai-workflow-automation/` into `~/.gemini/config/skills/`, `~/.claud
 - *"Cần đánh giá xem quy trình nào nên tự động hóa trước dựa trên chi phí, tần suất và rủi ro (Automation ROI Scoring)"*
 - *"Cần bản thiết kế kỹ thuật chi tiết theo mô hình Trigger - Condition - Action để triển khai trên n8n, Make, Zapier, Microsoft Power Automate hoặc Python script"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Automate repetitive business workflows end-to-end
+- **Target Audience:** Businesses
+- **Operating Manual:** See [skills/ai-workflow-automation/SKILL.md](./skills/ai-workflow-automation/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-workflow-automation to automate repetitive business workflows end-to-end."*
+
 ---
 
 ## License / Giấy phép

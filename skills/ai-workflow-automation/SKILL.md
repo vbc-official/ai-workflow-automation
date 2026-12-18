@@ -1,7 +1,7 @@
 ---
 name: ai-workflow-automation
 description: >-
-  Use when applying AI Workflow Automation: Phân tích quy trình nghiệp vụ, chấm điểm ROI nút thắt cổ chai (Frequency x Time Saved x Error Risk) và thiết kế kiến trúc tự động hóa Trigger-Condition-Action (n8n, Make, Zapier, Power Automate, Python) có idempotency, xử lý lỗi DLQ và cổng duyệt Human-in-the-Loop.
+  Use when you need to automate repetitive business workflows end-to-end | Kích hoạt khi cần tự động hóa các bước lặp lại trong công việc.
 ---
 
 # AI Workflow Automation
