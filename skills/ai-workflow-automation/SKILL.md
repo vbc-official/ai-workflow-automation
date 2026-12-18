@@ -1,17 +1,7 @@
 ---
 name: ai-workflow-automation
-description: Phân tích quy trình nghiệp vụ, chấm điểm ROI nút thắt cổ chai (Frequency x Time Saved x Error Risk) và thiết kế kiến trúc tự động hóa Trigger-Condition-Action (n8n, Make, Zapier, Power Automate, Python) có idempotency, xử lý lỗi DLQ và cổng duyệt Human-in-the-Loop.
-metadata:
-  code: AI-56
-  title: "AI Workflow Automation"
-  group: "Có thể thu phí"
-  priority: null
-  score: null
-  target_users: "Doanh nghiệp mọi quy mô"
-  menu_categories:
-    - "New Skills"
-    - "Automation"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Workflow Automation: Phân tích quy trình nghiệp vụ, chấm điểm ROI nút thắt cổ chai (Frequency x Time Saved x Error Risk) và thiết kế kiến trúc tự động hóa Trigger-Condition-Action (n8n, Make, Zapier, Power Automate, Python) có idempotency, xử lý lỗi DLQ và cổng duyệt Human-in-the-Loop.
 ---
 
 # AI Workflow Automation
